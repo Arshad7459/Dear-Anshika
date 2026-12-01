@@ -466,15 +466,16 @@ const LETTER_SECTIONS = [
   },
   {
     id: 'letter-p1-el',
-    text: "Dear Anshika Aaj se pehle 2 December mere liye bas ek normal din tha, mujhe is din ke aane se koi khushi nahi hoti thi. Par jab se tumse mila hun aur mujhe pata chala ki is din tumhara birthday hai, tab se ye din mere liye bahut bahut special ban gaya hai. 🫶 I know today is my favourite person BIRTHDAY aur mai tumhare sath is waqat nhi hun but ye kilometers ki duriyan sirf FILHAL hai  mai hamesha tumhare sath hun jahan tumhe meri jarurat hai is college se  bhale mujhe kuch mila ho na mila ho but mujhe ek Diamond jaisi BESTFRIEND jarur mil gyi hai aur mujhe aaj bhi yaad hai tumhara wo  program ka intro jisne mujhe tumse mila diya  ek aise ladki se jo dusron ke liye bahut mature hai sab ke liye sab karti hai prr mere liye aaj bhi wo mera BACCHA hai ek pyari si cute se beutifull girl thodi gusse wali thodi si bacchi thodi si naughty aur bahut PYARI jo dil ki GEM hai... so  i wish is din tumhe der saari khushiyan mile i pray to god for your better health & welth HAPPY BIRTHDAY MY DEAR and Thanku so much  for mera itna khayal rakhne ke liye itna care karne ke liye  . 🫶🏻🎂❤️ HAPPY BIRTHDAY DEAR ❤️ 🥺💖"
+    text: "Dear Anshika Aaj se pehle 2 December mere liye bas ek normal din tha, is din ke aane se mujhe koi khushi nahi hoti thi. Par jab se tumse mila hun aur pata chala ki is din tumhara birthday hai, tab se ye din mere liye bahut special ban gaya hai. 🫶Zindagi mein bahut log aate hain aur chale jaate hain, par kuch log aise hote hain jinke aane se sab kuch badal jaata hai. Tum mere liye wahi ho. Tumhare saath hone se mushkil din bhi aasan lagte hain, aur mujhe ye baat kabhi bolne ka mauka nahi milta, isliye aaj likh raha hun.Mujhe wo raat yaad hai jab tum akeli thi aur hum poori raat call pe the. Mai beech mein so gaya, sorry for that 😅 par sach batau, us raat mujhe achha laga ki tum kisi aur ke bajaye mujhse baat kar rahi thi. Aur last exam mein tumhe apne saath wali bench pe dekhna to alag hi scene tha. Mai paper se zyada tumhe dekh raha tha aur examiner mujhe dekh raha tha. 😂 Tumhari wajah se aaj bhi wo exam yaad rahega.Tum meri life ki un cheezon mein se ho jinke liye main sach mein shukraguzaar hun. Hamesha aise hi hansti raho aur apne sapne poore karo. Main yahin hun, hamesha. 🫶. so  i wish is din tumhe der saari khushiyan mile i pray to god for your better health & wealth HAPPY BIRTHDAY MY DEAR Baccha and Thanks you so much  for mera itna khayal rakhne ke liye itna care karne ke liye  . 🫶🏻🎂❤️ HAPPY BIRTHDAY DEAR ❤️ 🥺💖"
+"
   },
   {
     id: 'letter-p2-el',
-    text: "Aaj ka mera pura din sirf tumhare liye haiMeri dua hai ki tumhari har wish poori ho, tumhare saare sapne sach hon, aur tumhari smile hamesha aisi hi bani rahe. Tum sab kuch deserve karti ho."
+    text: "Tum sabka bahut khayal rakhti ho, par kabhi kabhi khud ka khayal rakhna bhool jaati ho. Isliye  agar kabhi tum thak jao, ya lage ki koi samajhne wala nahi hai, to yaad rakhna ki ek insaan hai jo bina kuch pooche tumhare saath khada rahega hamesha . Door hun, par dil se kabhi door nahi Meri life mein bahut kuch aayega aur jaayega, par tum mere liye hamesha khaas rahogi."
   },
   {
     id: 'letter-closing-el',
-    text: "aur sun rone mat lagna warna bahut marunga samjhi chalo ab ek pyari si smile deke celebreate karoo TAKE CARE❤️. 🫶🏻🎂❤️"
+    text: "Aur haan, jab tum nakhun lips pe rakhkar kuch sochti ho, us waqt tum itni cute lagti ho ki mera focus phir se paper se hat jata hai. 😂I .... YOU MORE THEN YOU KNOW  TAKE CARE❤️. 🫶🏻🎂❤️"
   }
 ];
 
